@@ -1,6 +1,6 @@
 ### Hi I'm Supakarn Yoojongdee, Welcome to my Github profile 👋
 
-🌱 I’m currently working as a site reliability engineer
+🌱 I’m currently working as a Devops/SRE
 
 ## Get in touch
 
