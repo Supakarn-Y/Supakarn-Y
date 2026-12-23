@@ -1,6 +1,6 @@
 ### Hi, I'm Supakarn Yoojongdee
 
-I'm a DevOps / Site Reliability Engineer with experience in Kubernetes infrastructure, GPU infrastructure, AI model deployment, and CI/CD automation.
+I'm a DevOps / Site Reliability Engineer from Thailand, with experience in Kubernetes infrastructure, GPU infrastructure, AI model deployment, and CI/CD automation.
 
 ## Professional Experience
 
